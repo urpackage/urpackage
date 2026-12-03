@@ -19,13 +19,13 @@
 
 ## Featured tool: Unrealizer
 
-I built **[Unrealizer](https://github.com/urpackage/Unrealizer)** (`GPL-3.0-or-later`) for the Unreal community so players, modders, and modelers have one open-source tool to inspect, convert, and kitbash classic Unreal games (UE1, UE2, and UE3 across PC, PlayStation 2, Dreamcast, Xbox, PlayStation 3, and Xbox 360).
+I built **[Unrealizer](https://github.com/urpackage-org/Unrealizer)** (`GPL-3.0-or-later`) for the Unreal community so players, modders, and modelers have one open-source tool to inspect, convert, and kitbash classic Unreal games (UE1, UE2, and UE3 across PC, PlayStation 2, Dreamcast, Xbox, PlayStation 3, and Xbox 360).
 
 My favorite feature is the **Character and Weapon Mixer**. You can combine heads, limbs, weapon barrels, stocks, and custom projectiles inside the 3D viewer and save small `.recipe.json` mixes to share with other players without distributing game files. I cannot wait to see what the community creates and shares with each other.
 
 - **Outputs:** glTF, FBX, PNG, WAV, 3D-printable STL/3MF, UnrealScript workspace, Map Builder (`.t3d`), and UT2004 `.usx` static meshes
 - **Platforms:** Windows installer / portable zip and Linux bundle (bring your own game files)
-- **Watch & Download v0.1.0:** [YouTube Walkthrough](https://youtu.be/vZRP-dSqHpI) · [GitHub Releases](https://github.com/urpackage/Unrealizer/releases/tag/v0.1.0) · [Nexus Mods](https://www.nexusmods.com/unrealtournament2004/mods/2516) · [ModDB](https://www.moddb.com/games/unreal-tournament-2004/downloads/unrealizer-v010) · [GameBanana](https://gamebanana.com/tools/25223) · [OldUnreal](https://www.oldunreal.com/phpBB3/viewtopic.php?t=11553) · [UT99.org](https://ut99.org/viewtopic.php?t=17421)
+- **Watch & Download v0.3.1:** [YouTube Walkthrough](https://youtu.be/vZRP-dSqHpI) · [GitHub Releases](https://github.com/urpackage-org/Unrealizer/releases/tag/v0.3.1) · [Nexus Mods](https://www.nexusmods.com/unrealtournament2004/mods/2516) · [ModDB](https://www.moddb.com/games/unreal-tournament-2004/downloads/unrealizer-v010) · [GameBanana](https://gamebanana.com/tools/25223) · [OldUnreal](https://www.oldunreal.com/phpBB3/viewtopic.php?t=11553) · [UT99.org](https://ut99.org/viewtopic.php?t=17421)
 
 ---
 
