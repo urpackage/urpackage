@@ -19,13 +19,17 @@
 
 ## Featured tool: Unrealizer
 
-I built **[Unrealizer](https://github.com/urpackage-org/Unrealizer)** (`GPL-3.0-or-later`) for the Unreal community so players, modders, and modelers have one open-source tool to inspect, convert, and kitbash classic Unreal games (UE1, UE2, and UE3 across PC, PlayStation 2, Dreamcast, Xbox, PlayStation 3, and Xbox 360).
+<a href="https://github.com/urpackage-org/Unrealizer"><img src="assets/unrealizer-corrupt-merc-render.jpg" alt="Corrupt Merc, a UT2004 and UT3 mix, rendered in Unrealizer Photo Mode with Studio lighting and shadows" width="100%"></a>
 
-My favorite feature is the **Character and Weapon Mixer**. You can combine heads, limbs, weapon barrels, stocks, and custom projectiles inside the 3D viewer and save small `.recipe.json` mixes to share with other players without distributing game files. I cannot wait to see what the community creates and shares with each other.
+[Unrealizer](https://github.com/urpackage-org/Unrealizer) (`GPL-3.0-or-later`) views, converts and mixes characters, weapons and maps from Unreal games, UE1 to UE5, including the PS2, Dreamcast, Xbox, PS3 and Xbox 360 editions.
 
-- **Outputs:** glTF, FBX, PNG, WAV, 3D-printable STL/3MF, UnrealScript workspace, Map Builder (`.t3d`), and UT2004 `.usx` static meshes
-- **Platforms:** Windows installer / portable zip and Linux bundle (bring your own game files)
-- **Watch & Download v0.3.5:** [YouTube Walkthrough](https://youtu.be/vZRP-dSqHpI) · [GitHub Releases](https://github.com/urpackage-org/Unrealizer/releases/tag/v0.3.5) · [Nexus Mods](https://www.nexusmods.com/unrealtournament2004/mods/2516) · [ModDB](https://www.moddb.com/games/unreal-tournament-2004/downloads/unrealizer-v010) · [GameBanana](https://gamebanana.com/tools/25223) · [OldUnreal](https://www.oldunreal.com/phpBB3/viewtopic.php?t=11553) · [UT99.org](https://ut99.org/viewtopic.php?t=17421)
+The Character and Weapon Mixer combines parts from different games in the 3D viewer. Mixes save as small `.recipe.json` files you can share without sharing game files, and they can be installed into UT2004.
+
+- Exports: glTF, FBX, PNG, WAV, STL/3MF, UnrealEd `.t3d` maps, and UT2004 static meshes
+- Photo Mode renders with shadows and ambient occlusion
+- UE4 support, including UT4 `.pak` files; UE5 cooked content is readable
+- Windows installer, portable zip and Linux build. No game files included.
+- v0.3.5: [GitHub Releases](https://github.com/urpackage-org/Unrealizer/releases/tag/v0.3.5) · [Nexus Mods](https://www.nexusmods.com/unrealtournament2004/mods/2516) · [ModDB](https://www.moddb.com/games/unreal-tournament-2004/downloads/unrealizer-v010) · [GameBanana](https://gamebanana.com/tools/25223) · [OldUnreal](https://www.oldunreal.com/phpBB3/viewtopic.php?t=11553) · [UT99.org](https://ut99.org/viewtopic.php?t=17421) · [v0.1.0 walkthrough video](https://youtu.be/vZRP-dSqHpI)
 
 ---
 
