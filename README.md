@@ -25,7 +25,7 @@ My favorite feature is the **Character and Weapon Mixer**. You can combine heads
 
 - **Outputs:** glTF, FBX, PNG, WAV, 3D-printable STL/3MF, UnrealScript workspace, Map Builder (`.t3d`), and UT2004 `.usx` static meshes
 - **Platforms:** Windows installer / portable zip and Linux bundle (bring your own game files)
-- **Watch & Download v0.3.1:** [YouTube Walkthrough](https://youtu.be/vZRP-dSqHpI) · [GitHub Releases](https://github.com/urpackage-org/Unrealizer/releases/tag/v0.3.1) · [Nexus Mods](https://www.nexusmods.com/unrealtournament2004/mods/2516) · [ModDB](https://www.moddb.com/games/unreal-tournament-2004/downloads/unrealizer-v010) · [GameBanana](https://gamebanana.com/tools/25223) · [OldUnreal](https://www.oldunreal.com/phpBB3/viewtopic.php?t=11553) · [UT99.org](https://ut99.org/viewtopic.php?t=17421)
+- **Watch & Download v0.3.4:** [YouTube Walkthrough](https://youtu.be/vZRP-dSqHpI) · [GitHub Releases](https://github.com/urpackage-org/Unrealizer/releases/tag/v0.3.4) · [Nexus Mods](https://www.nexusmods.com/unrealtournament2004/mods/2516) · [ModDB](https://www.moddb.com/games/unreal-tournament-2004/downloads/unrealizer-v010) · [GameBanana](https://gamebanana.com/tools/25223) · [OldUnreal](https://www.oldunreal.com/phpBB3/viewtopic.php?t=11553) · [UT99.org](https://ut99.org/viewtopic.php?t=17421)
 
 ---
 
