@@ -26,10 +26,11 @@
 The Character and Weapon Mixer combines parts from different games in the 3D viewer. Mixes save as small `.recipe.json` files you can share without sharing game files, and they can be installed into UT2004.
 
 - Exports: glTF, FBX, PNG, WAV, STL/3MF, UnrealEd `.t3d` maps, and UT2004 static meshes
+- Reads pre-release and prototype archives across UE1 (`Unreal 0.98`, Feb 1998 beta), early UE2 (`UTX build 763`, `Unreal II` 2000 and E3A, `UT2003 927`, `Unreal Warfare`), and Xbox 360 (`Gears of War` 1, 2, 3, and Judgment `.xxx`), and picks up default UC2 character and prop skins
 - Photo Mode renders with shadows and ambient occlusion
 - UE4 support, including UT4 `.pak` files; UE5 cooked content is readable
 - Windows installer, portable zip and Linux build. No game files included.
-- v0.3.9: [GitHub Releases](https://github.com/urpackage-org/Unrealizer/releases/tag/v0.3.9) · [Nexus Mods](https://www.nexusmods.com/unrealtournament2004/mods/2516) · [ModDB](https://www.moddb.com/games/unreal-tournament-2004/downloads/unrealizer-v010) · [GameBanana](https://gamebanana.com/tools/25223) · [OldUnreal](https://www.oldunreal.com/phpBB3/viewtopic.php?t=11553) · [UT99.org](https://ut99.org/viewtopic.php?t=17421) · [v0.3.5 walkthrough video](https://youtu.be/OVXuEYosCtg)
+- v0.3.10: [GitHub Releases](https://github.com/urpackage-org/Unrealizer/releases/tag/v0.3.10) · [User Guide](https://github.com/urpackage-org/Unrealizer/blob/main/docs/guide/README.md) · [Nexus Mods](https://www.nexusmods.com/unrealtournament2004/mods/2516) · [ModDB](https://www.moddb.com/games/unreal-tournament-2004/downloads/unrealizer-v010) · [GameBanana](https://gamebanana.com/tools/25223) · [OldUnreal](https://www.oldunreal.com/phpBB3/viewtopic.php?t=11553) · [UT99.org](https://ut99.org/viewtopic.php?t=17421) · [v0.3.5 walkthrough video](https://youtu.be/OVXuEYosCtg)
 
 ---
 
@@ -37,6 +38,7 @@ The Character and Weapon Mixer combines parts from different games in the 3D vie
 
 | Pack | What is inside | Links |
 |---|---|---|
+| **Unreal Tournament (1999) Roster (v1.0)** | 150 playable UT99 characters rebuilt for UT2004 from PC, PlayStation 2, Dreamcast, and Unreal 1, with team skins, classic voices, gibs, and UTComp support | [Nexus Mods](https://www.nexusmods.com/unrealtournament2004/mods/2518) · [ModDB](https://www.moddb.com/games/unreal-tournament-2004/addons/unreal-tournament-1999-roster-v10) · [GameBanana](https://gamebanana.com/mods/749895) · [Trailer](https://youtu.be/-lBFHLJHCQI) · [UT99.org](https://ut99.org/viewtopic.php?t=17423) · [OldUnreal](https://www.oldunreal.com/phpBB3/viewtopic.php?t=11556) |
 | **UT3 Characters for UT2004 (Release 1.3)** | All 76 UT3 multiplayer characters across 5 factions with normal-baked skins, team colors, UT3 voice banks, gibs, and UTComp support | [Nexus Mods](https://www.nexusmods.com/unrealtournament2004/mods/2513) · [ModDB](https://www.moddb.com/games/unreal-tournament-2004/addons/ut3-characters-for-ut2004-v10) · [Trailer](https://youtu.be/f4ZVktA88d0) |
 | **Unreal Championship 2 Character Pack (FinalRev 5.5.1)** | 36 UC2 Xbox characters rebuilt cleanly for UT2004 with team shaders, voices, Karma ragdolls, and online server support | [Nexus Mods](https://www.nexusmods.com/unrealtournament2004/mods/2472) · [ModDB](https://www.moddb.com/games/unreal-tournament-2004/addons/uc2-finalrev-551-lean) · [GameBanana](https://gamebanana.com/mods/233179) · [UT99.org](https://ut99.org/viewtopic.php?t=17419) · [OldUnreal](https://www.oldunreal.com/phpBB3/viewtopic.php?t=11551) |
 | **Hebeny (UC1 Memphis) for UT2004 (v1.0)** | Genuine 2002 Xbox Unreal Championship face art, `TexEnvMap` gloss shaders, 4 team skins, 1.5x gibs, restored SFX, and UTComp support | [Nexus Mods](https://www.nexusmods.com/unrealtournament2004/mods/2515) · [ModDB](https://www.moddb.com/games/unreal-tournament-2004/addons/hebeny-uc1-memphis-for-ut2004-v10) · [GameBanana](https://gamebanana.com/mods/749140) · [Trailer](https://youtu.be/dxcK8zIC1EI) · [UT99.org](https://ut99.org/viewtopic.php?t=17418) · [OldUnreal](https://www.oldunreal.com/phpBB3/viewtopic.php?t=11550) |
@@ -45,7 +47,6 @@ The Character and Weapon Mixer combines parts from different games in the 3D vie
 
 ## In the workshop (WIPs)
 
-- **UT99 Characters for UT2004:** Classic PC, PlayStation 2, and Dreamcast tournament rosters ported for UT2004
 - **Unreal II Characters for UT2004:** Golem characters from *Unreal II: The Awakening*
 - **UT99 Robots for UT3 (v2.0):** Remastered UT99 robot cast for Unreal Tournament 3
 - **urPackage UT2004 Restoration Pack:** Restoring and updating classic legacy `urPackage` releases
