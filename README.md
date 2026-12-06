@@ -8,7 +8,7 @@
   <a href="https://gamebanana.com/members/808304"><img src="https://img.shields.io/badge/GameBanana-urPackage-FFB61C?style=for-the-badge&amp;labelColor=090808" alt="GameBanana"></a>
   <a href="https://www.youtube.com/@urPackage"><img src="https://img.shields.io/badge/YouTube-%40urPackage-FFB61C?style=for-the-badge&amp;labelColor=090808" alt="YouTube"></a>
   <a href="https://steamcommunity.com/id/urpackage"><img src="https://img.shields.io/badge/Steam-urPackage-FFB61C?style=for-the-badge&amp;labelColor=090808" alt="Steam"></a>
-  <a href="https://urpackage.github.io/"><img src="https://img.shields.io/badge/Mod%20Hub-urpackage.github.io-FFDE80?style=for-the-badge&amp;labelColor=090808" alt="Mod Hub"></a>
+  <a href="https://urpackage.net/"><img src="https://img.shields.io/badge/Mod%20Hub-urpackage.net-FFDE80?style=for-the-badge&amp;labelColor=090808" alt="Mod Hub"></a>
 </p>
 
 <p align="center">
