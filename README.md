@@ -30,7 +30,7 @@ The Character and Weapon Mixer combines parts from different games in the 3D vie
 - Photo Mode renders with three-point cinematic lighting, AgX tone mapping, depth of field, and ambient occlusion
 - UE4 support, including UT4 `.pak` files; UE5 cooked content is readable
 - Windows installer, portable zip and Linux build. No game files included.
-- v0.3.17: [GitHub Releases](https://github.com/urpackage-org/Unrealizer/releases/tag/v0.3.17) · [User Guide](https://github.com/urpackage-org/Unrealizer/blob/main/docs/guide/README.md) · [Nexus Mods](https://www.nexusmods.com/unrealtournament2004/mods/2516) · [ModDB](https://www.moddb.com/games/unreal-tournament-2004/downloads/unrealizer-v010) · [GameBanana](https://gamebanana.com/tools/25223) · [OldUnreal](https://www.oldunreal.com/phpBB3/viewtopic.php?t=11553) · [UT99.org](https://ut99.org/viewtopic.php?t=17421) · [v0.3.5 walkthrough video](https://youtu.be/OVXuEYosCtg)
+- v0.3.18: [GitHub Releases](https://github.com/urpackage-org/Unrealizer/releases/tag/v0.3.18) · [User Guide](https://github.com/urpackage-org/Unrealizer/blob/main/docs/guide/README.md) · [Nexus Mods](https://www.nexusmods.com/unrealtournament2004/mods/2516) · [ModDB](https://www.moddb.com/games/unreal-tournament-2004/downloads/unrealizer-v010) · [GameBanana](https://gamebanana.com/tools/25223) · [OldUnreal](https://www.oldunreal.com/phpBB3/viewtopic.php?t=11553) · [UT99.org](https://ut99.org/viewtopic.php?t=17421) · [v0.3.5 walkthrough video](https://youtu.be/OVXuEYosCtg)
 
 ---
 
