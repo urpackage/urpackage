@@ -9,6 +9,8 @@
   <a href="https://www.youtube.com/@urPackage"><img src="https://img.shields.io/badge/YouTube-%40urPackage-FFB61C?style=for-the-badge&amp;labelColor=090808" alt="YouTube"></a>
   <a href="https://steamcommunity.com/id/urpackage"><img src="https://img.shields.io/badge/Steam-urPackage-FFB61C?style=for-the-badge&amp;labelColor=090808" alt="Steam"></a>
   <a href="https://dev.epicgames.com/community/profile/2zz21/jfishh"><img src="https://img.shields.io/badge/Epic%20Dev-jfishh-FFB61C?style=for-the-badge&amp;labelColor=090808" alt="Epic Developer Community"></a>
+  <a href="https://www.patreon.com/c/urPackage"><img src="https://img.shields.io/badge/Patreon-urPackage-FFB61C?style=for-the-badge&amp;labelColor=090808" alt="Patreon"></a>
+  <a href="https://ko-fi.com/urpackage"><img src="https://img.shields.io/badge/Ko--fi-urPackage-FFB61C?style=for-the-badge&amp;labelColor=090808" alt="Ko-fi"></a>
   <a href="https://urpackage.net/"><img src="https://img.shields.io/badge/Mod%20Hub-urpackage.net-FFDE80?style=for-the-badge&amp;labelColor=090808" alt="Mod Hub"></a>
 </p>
 
@@ -41,14 +43,19 @@ The Character and Weapon Mixer combines parts from different games in the 3D vie
 |---|---|---|
 | **Unreal Tournament (1999) Roster (v1.0)** | 150 playable UT99 characters rebuilt for UT2004 from PC, PlayStation 2, Dreamcast, and Unreal 1, with team skins, classic voices, gibs, and UTComp support | [Nexus Mods](https://www.nexusmods.com/unrealtournament2004/mods/2518) · [ModDB](https://www.moddb.com/games/unreal-tournament-2004/addons/unreal-tournament-1999-roster-v10) · [GameBanana](https://gamebanana.com/mods/749895) · [Trailer](https://youtu.be/-lBFHLJHCQI) · [UT99.org](https://ut99.org/viewtopic.php?t=17423) · [OldUnreal](https://www.oldunreal.com/phpBB3/viewtopic.php?t=11556) |
 | **UT3 Characters for UT2004 (Release 1.3)** | All 76 UT3 multiplayer characters across 5 factions with normal-baked skins, team colors, UT3 voice banks, gibs, and UTComp support | [Nexus Mods](https://www.nexusmods.com/unrealtournament2004/mods/2513) · [ModDB](https://www.moddb.com/games/unreal-tournament-2004/addons/ut3-characters-for-ut2004-v10) · [Trailer](https://youtu.be/f4ZVktA88d0) |
-| **Unreal Championship 2 Character Pack (FinalRev 5.5.1)** | 36 UC2 Xbox characters rebuilt cleanly for UT2004 with team shaders, voices, Karma ragdolls, and online server support | [Nexus Mods](https://www.nexusmods.com/unrealtournament2004/mods/2472) · [ModDB](https://www.moddb.com/games/unreal-tournament-2004/addons/uc2-finalrev-551-lean) · [GameBanana](https://gamebanana.com/mods/233179) · [UT99.org](https://ut99.org/viewtopic.php?t=17419) · [OldUnreal](https://www.oldunreal.com/phpBB3/viewtopic.php?t=11551) |
+| **Unreal Championship 2 Character Pack (FinalRev 5.5.2)** | 36 UC2 Xbox characters rebuilt cleanly for UT2004 with team shaders, voices, Karma ragdolls, and online server support | [Nexus Mods](https://www.nexusmods.com/unrealtournament2004/mods/2472) · [ModDB](https://www.moddb.com/games/unreal-tournament-2004/addons/uc2-finalrev-552-lean) · [GameBanana](https://gamebanana.com/mods/233179) · [UT99.org](https://ut99.org/viewtopic.php?t=17419) · [OldUnreal](https://www.oldunreal.com/phpBB3/viewtopic.php?t=11551) |
 | **Hebeny (UC1 Memphis) for UT2004 (v1.0)** | Genuine 2002 Xbox Unreal Championship face art, `TexEnvMap` gloss shaders, 4 team skins, 1.5x gibs, restored SFX, and UTComp support | [Nexus Mods](https://www.nexusmods.com/unrealtournament2004/mods/2515) · [ModDB](https://www.moddb.com/games/unreal-tournament-2004/addons/hebeny-uc1-memphis-for-ut2004-v10) · [GameBanana](https://gamebanana.com/mods/749140) · [Trailer](https://youtu.be/dxcK8zIC1EI) · [UT99.org](https://ut99.org/viewtopic.php?t=17418) · [OldUnreal](https://www.oldunreal.com/phpBB3/viewtopic.php?t=11550) |
 
 ---
 
 ## In the workshop (WIPs)
 
+- **Unreal Championship 2 Total Conversion:** Bringing the Xbox classic into UT2004 (biggest WIP yet)
 - **Unreal II Characters for UT2004:** Golem characters from *Unreal II: The Awakening*
 - **UT99 Robots for UT3 (v2.0):** Remastered UT99 robot cast for Unreal Tournament 3
 - **urPackage UT2004 Restoration Pack:** Restoring and updating classic legacy `urPackage` releases
 - **Crossover Character Packs:** Experimental character conversions from classic fighters and sci-fi titles
+
+---
+
+<sub>urPackage is made by Jared Fisher (jf1shh). AI tools and games: [jaredfisher.dev](https://jaredfisher.dev/). urPackage™ and the "up" badge are trademarks of Jared Fisher. Fan ports are free and never for sale ([legal](https://urpackage.net/legal.html)).</sub>
