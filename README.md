@@ -9,8 +9,7 @@
   <a href="https://www.youtube.com/@urPackage"><img src="https://img.shields.io/badge/YouTube-%40urPackage-FFB61C?style=for-the-badge&amp;labelColor=090808" alt="YouTube"></a>
   <a href="https://steamcommunity.com/id/urpackage"><img src="https://img.shields.io/badge/Steam-urPackage-FFB61C?style=for-the-badge&amp;labelColor=090808" alt="Steam"></a>
   <a href="https://dev.epicgames.com/community/profile/2zz21/jfishh"><img src="https://img.shields.io/badge/Epic%20Dev-jfishh-FFB61C?style=for-the-badge&amp;labelColor=090808" alt="Epic Developer Community"></a>
-  <a href="https://www.patreon.com/c/urPackage"><img src="https://img.shields.io/badge/Patreon-urPackage-FFB61C?style=for-the-badge&amp;labelColor=090808" alt="Patreon"></a>
-  <a href="https://ko-fi.com/urpackage"><img src="https://img.shields.io/badge/Ko--fi-urPackage-FFB61C?style=for-the-badge&amp;labelColor=090808" alt="Ko-fi"></a>
+  <a href="https://urpackage.net/support.html"><img src="https://img.shields.io/badge/Support-urPackage-FFB61C?style=for-the-badge&amp;labelColor=090808" alt="Support urPackage"></a>
   <a href="https://urpackage.net/"><img src="https://img.shields.io/badge/Mod%20Hub-urpackage.net-FFDE80?style=for-the-badge&amp;labelColor=090808" alt="Mod Hub"></a>
 </p>
 
@@ -29,7 +28,8 @@
 The Character and Weapon Mixer combines parts from different games in the 3D viewer. Mixes save as small `.recipe.json` files you can share without sharing game files, and they can be installed into UT2004.
 
 - Exports: glTF, FBX, PNG, WAV, STL/3MF, UnrealEd `.t3d` maps, and UT2004 static meshes
-- Reads pre-release and prototype archives across UE1 (`Unreal 0.98`, Feb 1998 beta), early UE2 (`UTX build 763`, `Unreal II` 2000 and E3A, `UT2003 927`, `Unreal Warfare`), and Xbox 360 (`Gears of War` 1, 2, 3, and Judgment `.xxx`), and picks up default UC2 character and prop skins
+- Coming in the next release, still in testing: UT2004 character porting and movie mode
+- Reads some pre-release UE1 and UE2 package versions (still in testing) and picks up default UC2 character and prop skins
 - Photo Mode renders with three-point cinematic lighting, AgX tone mapping, depth of field, and ambient occlusion
 - UE4 support, including UT4 `.pak` files; UE5 cooked content is readable
 - Windows installer, portable zip and Linux build. No game files included.
