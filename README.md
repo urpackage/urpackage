@@ -9,6 +9,7 @@
   <a href="https://www.youtube.com/@urPackage"><img src="https://img.shields.io/badge/YouTube-%40urPackage-FFB61C?style=for-the-badge&amp;labelColor=090808" alt="YouTube"></a>
   <a href="https://x.com/urPackage"><img src="https://img.shields.io/badge/X-%40urPackage-FFB61C?style=for-the-badge&amp;labelColor=090808" alt="X"></a>
   <a href="https://bsky.app/profile/urpackage.bsky.social"><img src="https://img.shields.io/badge/Bluesky-urpackage.bsky.social-FFB61C?style=for-the-badge&amp;labelColor=090808" alt="Bluesky"></a>
+  <a href="https://discord.gg/PQfaxc952"><img src="https://img.shields.io/badge/Discord-Join%20urPackage-FFB61C?style=for-the-badge&amp;labelColor=090808" alt="Discord"></a>
   <a href="https://steamcommunity.com/id/urpackage"><img src="https://img.shields.io/badge/Steam-urPackage-FFB61C?style=for-the-badge&amp;labelColor=090808" alt="Steam"></a>
   <a href="https://dev.epicgames.com/community/profile/2zz21/jfishh"><img src="https://img.shields.io/badge/Epic%20Dev-jfishh-FFB61C?style=for-the-badge&amp;labelColor=090808" alt="Epic Developer Community"></a>
   <a href="https://www.patreon.com/c/urPackage"><img src="https://img.shields.io/badge/Patreon-urPackage-FFB61C?style=for-the-badge&amp;labelColor=090808" alt="Patreon"></a>
@@ -50,7 +51,7 @@ The Character and Weapon Mixer combines parts from different games in the 3D vie
 | **Unreal Championship 2 Character Pack (FinalRev 5.5.2)** | 36 UC2 Xbox characters rebuilt cleanly for UT2004 with team shaders, voices, Karma ragdolls, and online server support | [Nexus Mods](https://www.nexusmods.com/unrealtournament2004/mods/2472) · [ModDB](https://www.moddb.com/games/unreal-tournament-2004/addons/uc2-finalrev-552-lean) · [GameBanana](https://gamebanana.com/mods/233179) · [UT99.org](https://ut99.org/viewtopic.php?t=17419) · [OldUnreal](https://www.oldunreal.com/phpBB3/viewtopic.php?t=11551) |
 | **Hebeny (UC1 Memphis) for UT2004 (v1.0)** | Genuine 2002 Xbox Unreal Championship face art, `TexEnvMap` gloss shaders, 4 team skins, 1.5x gibs, restored SFX, and UTComp support | [Nexus Mods](https://www.nexusmods.com/unrealtournament2004/mods/2515) · [ModDB](https://www.moddb.com/games/unreal-tournament-2004/addons/hebeny-uc1-memphis-for-ut2004-v10) · [GameBanana](https://gamebanana.com/mods/749140) · [Trailer](https://youtu.be/dxcK8zIC1EI) · [UT99.org](https://ut99.org/viewtopic.php?t=17418) · [OldUnreal](https://www.oldunreal.com/phpBB3/viewtopic.php?t=11550) |
 
-**Found a bug in a pack?** See [Known Issues](https://urpackage.net/known-issues.html) or [report it](https://github.com/urpackage-org/mod-packs-issues/issues/new/choose).
+**Found a bug in a pack?** See [Known Issues](https://urpackage.net/known-issues.html) or [report it](https://github.com/urpackage-org/mod-packs-issues/issues/new/choose). Questions and modding help: [Discord](https://discord.gg/PQfaxc952).
 
 ---
 
