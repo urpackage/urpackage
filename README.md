@@ -33,7 +33,7 @@
 The Character and Weapon Mixer combines parts from different games in the 3D viewer. Mixes save as small `.recipe.json` files you can share without sharing game files, and they can be installed into UT2004.
 
 - Exports: glTF, FBX, PNG, WAV, STL/3MF, UnrealEd `.t3d` maps, and UT2004 static meshes
-- Coming in the next release, still in testing: UT2004 character porting and movie mode
+- Built-in Port to UT2004 tab (UE1-UE5 characters, Precision mode, and Unreal II Golem bake) and Movie Mode (still in testing)
 - Reads some pre-release UE1 and UE2 package versions (still in testing) and picks up default UC2 character and prop skins
 - Photo Mode renders with three-point cinematic lighting, AgX tone mapping, depth of field, and ambient occlusion
 - UE4 support, including UT4 `.pak` files; UE5 cooked content is readable
