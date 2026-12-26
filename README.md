@@ -42,6 +42,22 @@ The Character and Weapon Mixer combines parts from different games in the 3D vie
 
 ---
 
+## Featured renderer: UrGLDrv
+
+<a href="https://github.com/urpackage-org/UrGLDrv"><img src="assets/urgldrv-showcase.jpg" alt="UrGLDrv v0.2.0 showing UT99 CityIntro Stock vs UrGLDrv side-by-side above UT2004 DM-Rankin and UT99 DM-Gothic with sidecar PBR, 4x MSAA, and bloom" width="100%"></a>
+
+[UrGLDrv](https://github.com/urpackage-org/UrGLDrv) (`MPL-2.0`) is an open-source OpenGL 4.3+ Core render device for Unreal Tournament 2004 and Unreal Tournament (1999) on Windows and Linux.
+
+It drops in beside stock `OpenGLDrv`, keeps visual parity with original maps and mods, and adds optional MSAA, bloom, shader-based color correction, and drop-in `TexturesPBR/` sidecar PBR maps without editing stock `.utx` or `.u` files.
+
+- Targets UT2004 (OldUnreal v3374 x64 on Windows and Linux, Retail v3369 x86 on Windows) and UT99 (OldUnreal v469f x64/x86 and Classic Retail v436 x86)
+- Loads external `_N`, `_R`, `_S`, `_M`, `_A`, and `_E` sidecars in `.dds` or `.tga` format for maps, terrain, weapons, vehicles, and characters
+- Zero-cost fast path for neutral stock maps, plus configurable 0/2/4/8x MSAA, half-res Gaussian bloom, and `BareSkinMatte` locks
+- Static C/C++ runtime builds with zero vendor-specific GL extensions and no game files included
+- v0.2.0: [GitHub Releases](https://github.com/urpackage-org/UrGLDrv/releases/tag/v0.2.0) · [Source and Docs](https://github.com/urpackage-org/UrGLDrv) · [Screenshots and Downloads on urpackage.net](https://urpackage.net/#urgldrv)
+
+---
+
 ## Released UT2004 character packs
 
 | Pack | What is inside | Links |
