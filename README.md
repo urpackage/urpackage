@@ -44,17 +44,17 @@ The Character and Weapon Mixer combines parts from different games in the 3D vie
 
 ## Featured renderer: UrGLDrv
 
-<a href="https://github.com/urpackage-org/UrGLDrv"><img src="assets/urgldrv-showcase.jpg" alt="UrGLDrv showing UT99 CityIntro Stock vs UrGLDrv side-by-side above UT2004 DM-Rankin and UT99 DM-Gothic with sidecar PBR, 4x MSAA, and bloom" width="100%"></a>
+<a href="https://github.com/urpackage-org/UrGLDrv"><img src="assets/urgldrv-showcase.jpg" alt="UrGLDrv v0.3.3 4K Stock vs Full PBR comparisons across UT2004 Akasha and Matrix, DM-Deck17, DM-Rankin, and UT99 CTF-Coret" width="100%"></a>
 
 [UrGLDrv](https://github.com/urpackage-org/UrGLDrv) (`MPL-2.0`) is an open-source OpenGL 4.3+ Core render device for Unreal Tournament 2004 and Unreal Tournament (1999) on Windows and Linux.
 
-It drops in beside stock `OpenGLDrv`, keeps visual parity with original maps and mods on a zero-cost neutral fast path, and adds optional modern GPU rendering and drop-in `TexturesPBR/` sidecar packs without editing stock `.utx` or `.u` files.
+It drops in beside stock `OpenGLDrv`, matches stock visuals on a zero-cost neutral fast path, and adds optional modern GPU rendering and drop-in `TexturesPBR/` character and map packs without editing stock `.utx` or `.u` files.
 
 - Targets all 7 builds: UT2004 (OldUnreal v3374 x64 on Windows and Linux, Retail v3369 x86 on Windows) and UT99 (OldUnreal v469f x64/x86 and Classic Retail v436 x86)
-- Split stock and PBR shaders with drop-in `.zip`/`.upbr` texture packs (per-archive `UrGLDrv_Materials.ini`, alphabetical layering, loose-file override priority, `NormalFrom`/`OrmFrom` map aliasing) supporting direct GPU compressed DDS (`BC4`/`BC5`/`BC7` and multi-mip `DXT1`/`DXT3`/`DXT5`), packed `_ORM`/`_ORMH` (including per-pixel skin masks in `_ORM` alpha), `_D`, `_N` (with BC5 Z-reconstruction), `_A`, `_R`, `_S`, `_M`, `_H` (POM), and `_E` in `.dds` or `.tga`
-- Modern shading and post-processing: `GL_RGBA16F` HDR with linear bloom and ACES/AgX tone mapping, clean LDR HUD separation, Parallax Occlusion Mapping, Fresnel rim lighting, Specular AA, Skin Scatter, Ambient IBL, 4-tap bicubic lightmaps, soft particles, half-res GTAO, screen-space reflections (SSR), HUD-protected FXAA, and AMD FidelityFX CAS
+- Split stock and PBR shaders with drop-in `.zip`/`.upbr` texture packs (per-archive `UrGLDrv_Materials.ini`, alphabetical layering, loose-file override priority, `NormalFrom`/`OrmFrom` aliasing) supporting GPU-compressed DDS (`BC4`/`BC5`/`BC7` and multi-mip `DXT1`/`DXT3`/`DXT5`), packed `_ORM`/`_ORMH` (including per-pixel skin masks in `_ORM` alpha), `_D`, `_N` (with BC5 Z-reconstruction), `_A`, `_R`, `_S`, `_M`, `_H` (POM), and `_E`
+- Modern shading and post-processing: `GL_RGBA16F` HDR with Neutral HDR (`ToneMap=3`), ACES (`ToneMap=1`), and AgX (`ToneMap=2`), tunable linear bloom (`BloomThreshold`, `BloomIntensity`), clean LDR HUD separation, real-time `ShadowBitmapMaterial` and `BlobShadow` projectors, PBR overlay shader preservation, Parallax Occlusion Mapping, Fresnel rim lighting, Specular AA, Skin Scatter, Ambient IBL, 4-tap bicubic lightmaps, soft particles, half-res GTAO, screen-space reflections (SSR), HUD-protected FXAA, and AMD FidelityFX CAS
 - Static C/C++ runtime builds with zero external libraries, zero vendor-specific GL extensions, and no game files included
-- v0.3.2: [GitHub Releases](https://github.com/urpackage-org/UrGLDrv/releases) · [Source and Docs](https://github.com/urpackage-org/UrGLDrv) · [Screenshots and Downloads on urpackage.net](https://urpackage.net/#urgldrv)
+- v0.3.3: [GitHub Releases](https://github.com/urpackage-org/UrGLDrv/releases/tag/v0.3.3) · [Source and Docs](https://github.com/urpackage-org/UrGLDrv) · [4K Screenshots and Downloads on urpackage.net](https://urpackage.net/#urgldrv)
 
 ---
 
