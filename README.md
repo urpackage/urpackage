@@ -54,7 +54,7 @@ It drops in beside stock `OpenGLDrv`, matches stock visuals on a zero-cost neutr
 - Split stock and PBR shaders with drop-in `.zip`/`.upbr` texture packs (per-archive `UrGLDrv_Materials.ini`, alphabetical layering, loose-file override priority, `NormalFrom`/`OrmFrom` aliasing) supporting GPU-compressed DDS (`BC4`/`BC5`/`BC7` and multi-mip `DXT1`/`DXT3`/`DXT5`), packed `_ORM`/`_ORMH` (including per-pixel skin masks in `_ORM` alpha), `_D`, `_N` (with BC5 Z-reconstruction), `_A`, `_R`, `_S`, `_M`, `_H` (POM), and `_E`
 - Modern shading and post-processing: `GL_RGBA16F` HDR with Neutral HDR (`ToneMap=3`), ACES (`ToneMap=1`), and AgX (`ToneMap=2`), tunable linear bloom (`BloomThreshold`, `BloomIntensity`), clean LDR HUD separation, real-time `ShadowBitmapMaterial` and `BlobShadow` projectors, PBR overlay shader preservation, Parallax Occlusion Mapping, Fresnel rim lighting, Specular AA, Skin Scatter, Ambient IBL, 4-tap bicubic lightmaps, soft particles, half-res GTAO, screen-space reflections (SSR), HUD-protected FXAA, and AMD FidelityFX CAS
 - Static C/C++ runtime builds with zero external libraries, zero vendor-specific GL extensions, and no game files included
-- v0.3.3: [GitHub Releases](https://github.com/urpackage-org/UrGLDrv/releases/tag/v0.3.3) · [Source and Docs](https://github.com/urpackage-org/UrGLDrv) · [4K Screenshots and Downloads on urpackage.net](https://urpackage.net/#urgldrv)
+- v0.3.4: [GitHub Releases](https://github.com/urpackage-org/UrGLDrv/releases/tag/v0.3.4) · [Source and Docs](https://github.com/urpackage-org/UrGLDrv) · [4K Screenshots and Downloads on urpackage.net](https://urpackage.net/#urgldrv)
 
 ---
 
