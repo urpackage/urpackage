@@ -6,6 +6,8 @@
   <a href="https://www.nexusmods.com/profile/urPackage"><img src="https://img.shields.io/badge/Nexus%20Mods-urPackage-FFB61C?style=for-the-badge&amp;labelColor=090808" alt="Nexus Mods"></a>
   <a href="https://www.moddb.com/members/urpackage"><img src="https://img.shields.io/badge/ModDB-urPackage-FFB61C?style=for-the-badge&amp;labelColor=090808" alt="ModDB"></a>
   <a href="https://gamebanana.com/members/808304"><img src="https://img.shields.io/badge/GameBanana-urPackage-FFB61C?style=for-the-badge&amp;labelColor=090808" alt="GameBanana"></a>
+  <a href="https://www.utzone.de/forum/member.php?u=4918"><img src="https://img.shields.io/badge/UTzone.de-urPackage-FFB61C?style=for-the-badge&amp;labelColor=090808" alt="UTzone.de"></a>
+  <a href="https://unrealarchive.org/authors/urpackage/index.html"><img src="https://img.shields.io/badge/Unreal%20Archive-urPackage-FFB61C?style=for-the-badge&amp;labelColor=090808" alt="Unreal Archive"></a>
   <a href="https://www.youtube.com/@urPackage"><img src="https://img.shields.io/badge/YouTube-%40urPackage-FFB61C?style=for-the-badge&amp;labelColor=090808" alt="YouTube"></a>
   <a href="https://x.com/urPackage"><img src="https://img.shields.io/badge/X-%40urPackage-FFB61C?style=for-the-badge&amp;labelColor=090808" alt="X"></a>
   <a href="https://bsky.app/profile/urpackage.bsky.social"><img src="https://img.shields.io/badge/Bluesky-urpackage.bsky.social-FFB61C?style=for-the-badge&amp;labelColor=090808" alt="Bluesky"></a>
@@ -26,6 +28,12 @@
 
 ## Featured tool: Unrealizer
 
+<p>
+  <a href="https://github.com/urpackage-org/Unrealizer/releases/latest"><img src="https://img.shields.io/github/v/release/urpackage-org/Unrealizer?style=for-the-badge&amp;label=Latest&amp;color=FFB61C&amp;labelColor=090808" alt="Unrealizer latest release"></a>
+  <a href="https://github.com/urpackage-org/Unrealizer/releases"><img src="https://img.shields.io/github/downloads/urpackage-org/Unrealizer/total?style=for-the-badge&amp;label=Downloads&amp;color=19100B&amp;labelColor=090808" alt="Unrealizer total downloads"></a>
+  <a href="https://github.com/urpackage-org/Unrealizer"><img src="https://img.shields.io/github/stars/urpackage-org/Unrealizer?style=for-the-badge&amp;label=Stars&amp;color=19100B&amp;labelColor=090808" alt="Unrealizer stars"></a>
+</p>
+
 <a href="https://github.com/urpackage-org/Unrealizer"><img src="assets/unrealizer-corrupt-merc-render.jpg" alt="Corrupt Merc, a UT2004 and UT3 mix, rendered in Unrealizer Photo Mode with Studio lighting and shadows" width="100%"></a>
 
 [Unrealizer](https://github.com/urpackage-org/Unrealizer) (`GPL-3.0-or-later`) views, converts and mixes characters, weapons and maps from Unreal games, UE1 to UE5, including the PS2, Dreamcast, Xbox, PS3 and Xbox 360 editions.
@@ -43,6 +51,12 @@ The Character and Weapon Mixer combines parts from different games in the 3D vie
 ---
 
 ## Featured renderer: UrGLDrv
+
+<p>
+  <a href="https://github.com/urpackage-org/UrGLDrv/releases/latest"><img src="https://img.shields.io/github/v/release/urpackage-org/UrGLDrv?style=for-the-badge&amp;label=Latest&amp;color=FFB61C&amp;labelColor=090808" alt="UrGLDrv latest release"></a>
+  <a href="https://github.com/urpackage-org/UrGLDrv/releases"><img src="https://img.shields.io/github/downloads/urpackage-org/UrGLDrv/total?style=for-the-badge&amp;label=Downloads&amp;color=19100B&amp;labelColor=090808" alt="UrGLDrv total downloads"></a>
+  <a href="https://github.com/urpackage-org/UrGLDrv"><img src="https://img.shields.io/github/stars/urpackage-org/UrGLDrv?style=for-the-badge&amp;label=Stars&amp;color=19100B&amp;labelColor=090808" alt="UrGLDrv stars"></a>
+</p>
 
 <a href="https://github.com/urpackage-org/UrGLDrv"><img src="assets/urgldrv-showcase.jpg" alt="UrGLDrv v0.3.4 4K Stock vs Full PBR comparisons across UT2004 Akasha and Matrix, DM-Deck17, DM-Rankin, and UT99 CTF-Coret" width="100%"></a>
 
