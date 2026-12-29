@@ -10,8 +10,8 @@
   <a href="https://unrealarchive.org/authors/urpackage/index.html"><img src="https://img.shields.io/badge/Unreal%20Archive-urPackage-FFB61C?style=for-the-badge&amp;labelColor=090808" alt="Unreal Archive"></a>
   <a href="https://www.youtube.com/@urPackage"><img src="https://img.shields.io/badge/YouTube-%40urPackage-FFB61C?style=for-the-badge&amp;labelColor=090808" alt="YouTube"></a>
   <a href="https://x.com/urPackage"><img src="https://img.shields.io/badge/X-%40urPackage-FFB61C?style=for-the-badge&amp;labelColor=090808" alt="X"></a>
-  <a href="https://bsky.app/profile/urpackage.bsky.social"><img src="https://img.shields.io/badge/Bluesky-urpackage.bsky.social-FFB61C?style=for-the-badge&amp;labelColor=090808" alt="Bluesky"></a>
-  <a href="https://discord.gg/uz86aNuJX6"><img src="https://img.shields.io/badge/Discord-Join%20urPackage-FFB61C?style=for-the-badge&amp;labelColor=090808" alt="Discord"></a>
+  <a href="https://bsky.app/profile/urpackage.net"><img src="https://img.shields.io/badge/Bluesky-%40urpackage.net-FFB61C?style=for-the-badge&amp;labelColor=090808" alt="Bluesky"></a>
+  <a href="https://discord.gg/uz86aNuJX6"><img src="https://img.shields.io/discord/1581720598520922234?style=for-the-badge&amp;logo=discord&amp;label=Discord&amp;color=FFB61C&amp;labelColor=090808" alt="Discord"></a>
   <a href="https://steamcommunity.com/id/urpackage"><img src="https://img.shields.io/badge/Steam-urPackage-FFB61C?style=for-the-badge&amp;labelColor=090808" alt="Steam"></a>
   <a href="https://dev.epicgames.com/community/profile/2zz21/jfishh"><img src="https://img.shields.io/badge/Epic%20Dev-jfishh-FFB61C?style=for-the-badge&amp;labelColor=090808" alt="Epic Developer Community"></a>
   <a href="https://www.patreon.com/c/urPackage"><img src="https://img.shields.io/badge/Patreon-urPackage-FFB61C?style=for-the-badge&amp;labelColor=090808" alt="Patreon"></a>
