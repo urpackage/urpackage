@@ -58,7 +58,7 @@ The Character and Weapon Mixer combines parts from different games in the 3D vie
   <a href="https://github.com/urpackage-org/UrGLDrv"><img src="https://img.shields.io/github/stars/urpackage-org/UrGLDrv?style=for-the-badge&amp;label=Stars&amp;color=19100B&amp;labelColor=090808" alt="UrGLDrv stars"></a>
 </p>
 
-<a href="https://github.com/urpackage-org/UrGLDrv"><img src="assets/urgldrv-showcase.jpg" alt="UrGLDrv v0.3.4 4K Stock vs Full PBR comparisons across UT2004 Akasha and Matrix, DM-Deck17, DM-Rankin, and UT99 CTF-Coret" width="100%"></a>
+<a href="https://github.com/urpackage-org/UrGLDrv"><img src="assets/urgldrv-showcase.jpg" alt="UrGLDrv v0.3.8 4K Stock vs Full PBR close-up detail comparisons across UT2004 Akasha, Matrix, DM-Deck17, and UT99 CTF-Coret" width="100%"></a>
 
 [UrGLDrv](https://github.com/urpackage-org/UrGLDrv) (`MPL-2.0`) is an open-source OpenGL 4.3+ Core render device for Unreal Tournament 2004 and Unreal Tournament (1999) on Windows and Linux.
 
